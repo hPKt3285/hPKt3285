@@ -10,9 +10,9 @@ Learning software development and using GitHub to keep notes and build small pro
 
 ## This week
 
-- Tidying the README checks in `hello-github` into one shared script
-- Writing up what I run into as short notes on my personal site
-- Reading Actions logs instead of just waiting for a green check
+- Reorganising the `notes` repository so each note has a predictable path
+- Writing up how commit signing with an SSH key is set up on Windows
+- Linking the notes repository from the personal site
 
 ## What this account is for
 
