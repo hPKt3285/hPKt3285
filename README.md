@@ -10,9 +10,9 @@ Learning software development and using GitHub to keep notes and build small pro
 
 ## This week
 
-- Reorganising the `notes` repository so each note has a predictable path
-- Writing up how commit signing with an SSH key is set up on Windows
-- Linking the notes repository from the personal site
+- Making the `hello-github` workflow start only when the files it checks change
+- Writing down the `paths` filter and its required-check pitfall in `notes`
+- Keeping the notes index in date order as new notes are added
 
 ## What this account is for
 
